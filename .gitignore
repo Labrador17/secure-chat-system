@@ -1,0 +1,17 @@
+# Logs
+logs/
+
+# Received files
+received_files/
+
+# Private TLS key
+certs/key.pem
+
+# Go binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# VS Code
+.vscode/
